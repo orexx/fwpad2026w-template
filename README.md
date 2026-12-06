@@ -1,6 +1,6 @@
 # fwpad2026w: homework repository
 
-**fwpad2026w (please replace with the course title)**, MU - Modul University Vienna, Winter term 2026, Rony G. Flatscher
+**Fundamentals of WebApplication Programming And Development**, MU - Modul University Vienna, Winter semester 2026/27, Rony G. Flatscher
 
 This repository was created from the course template
 <https://github.com/orexx/fwpad2026w-template>. It holds your homework and project files.
